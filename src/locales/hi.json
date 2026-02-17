@@ -1,0 +1,414 @@
+{
+  "cta": {
+    "title": "आज ही अपने Business को Digital बनाएं",
+    "subtitle": "7–15 दिन में website/app ready। Affordable pricing। Free support included।",
+    "whatsapp": "WhatsApp पर बात करें",
+    "call": "Call करें"
+  },
+  
+  "contact": {
+    "title": "हमसे संपर्क करें",
+    "subtitle": "हम आपकी मदद के लिए यहाँ हैं। WhatsApp, Call या Form — जिस तरह चाहें संपर्क करें।",
+
+    "whatsappMessage": "नमस्ते! मुझे आपकी services के बारे में जानना है।",
+
+    "whatsappTitle": "WhatsApp पर बात करें",
+    "whatsappDesc": "सबसे तेज़ और आसान तरीका। Message करें और instant reply पाएं।",
+    "whatsappBtn": "WhatsApp खोलें",
+
+    "callTitle": "Call करें",
+    "callDesc": "Direct बात करना चाहते हैं? अभी call करें।",
+
+    "formTitle": "या Form भरें",
+    "formSubtitle": "हम 24 घंटे के अंदर reply करेंगे।",
+
+    "officeTitle": "हमारा ऑफिस",
+
+    "addressTitle": "Address",
+    "addressDesc": "हम India के सभी States में clients को services देते हैं। Meetings online या offline — जैसा आप चाहें।",
+
+    "hoursTitle": "Working Hours",
+    "weekdays": "Monday – Saturday",
+    "weekdayTime": "10:00 AM – 7:00 PM",
+    "sunday": "Sunday",
+    "sundayTime": "Appointment के अनुसार",
+    "supportNote": "WhatsApp support 24/7 उपलब्ध है।",
+
+    "emailTitle": "Email",
+    "emailDesc": "Detailed queries के लिए email करें। हम 24–48 घंटे में reply करते हैं।",
+
+    "serviceAreaTitle": "Service Area",
+    "serviceAreaMain": "पूरे Bihar में services",
+    "serviceAreaDesc": "Patna, Gaya, Bhagalpur, Muzaffarpur, Darbhanga और सभी districts। Pan-India services भी available हैं।",
+
+    "mapTitle": "Google Maps Location",
+    "meetingNote": "Meeting schedule करना चाहते हैं? WhatsApp पर बताएं।",
+
+    "faqTitle": "अक्सर पूछे जाने वाले सवाल",
+    "faq": {
+      "q1": "क्या आप सिर्फ़ Bihar में ही services देते हैं?",
+      "a1": "नहीं। हम पूरे India में services provide करते हैं। ज़्यादातर काम online होता है, इसलिए location कोई problem नहीं है।",
+      "q2": "Meeting कहाँ होगी?",
+      "a2": "आप Patna office visit कर सकते हैं या video call पर discussion कर सकते हैं — जैसा आपको convenient लगे।",
+      "q3": "Payment कैसे करनी होगी?",
+      "a3": "UPI, bank transfer या card — सभी options available हैं। आमतौर पर 50% advance और 50% completion पर।",
+      "q4": "Emergency support मिलेगा?",
+      "a4": "हाँ। WhatsApp पर हम हमेशा available रहते हैं और urgent issues को priority पर handle करते हैं।"
+    }
+  },
+  
+  "how": {
+    "whatsappMessage": "नमस्ते! मुझे project start करना है।",
+    "title": "कैसे काम करता है?",
+    "subtitle": "4 simple steps में आपकी website/app तैयार",
+    "startNow": "आज ही शुरू करें",
+
+    "timelineTitle": "Timeline & Deliverables",
+
+   "timeline": {
+  "day1": {
+    "title": "📅 दिन 1–3: चर्चा एवं योजना",
+    "p1": "आवश्यकताओं पर विस्तृत चर्चा",
+    "p2": "डिज़ाइन नमूने की स्वीकृति",
+    "p3": "सामग्री का संग्रह",
+    "p4": "50% अग्रिम भुगतान"
+  },
+  "day2": {
+    "title": "🎨 दिन 4–10: विकास कार्य",
+    "p1": "वेबसाइट या एप्लिकेशन का विकास",
+    "p2": "आवश्यक विशेषताओं का कार्यान्वयन",
+    "p3": "नियमित प्रगति अपडेट",
+    "p4": "आवश्यक संशोधन"
+  },
+  "day3": {
+    "title": "🧪 दिन 11–13: परीक्षण",
+    "p1": "संपूर्ण परीक्षण प्रक्रिया",
+    "p2": "त्रुटियों का सुधार",
+    "p3": "मोबाइल अनुकूलता की जाँच",
+    "p4": "गति एवं प्रदर्शन अनुकूलन"
+  },
+  "day4": {
+    "title": "🚀 दिन 14–15: लॉन्च",
+    "p1": "अंतिम स्वीकृति",
+    "p2": "वेबसाइट/एप्लिकेशन का लाइव प्रकाशन",
+    "p3": "प्रयोग एवं प्रबंधन प्रशिक्षण (यदि आवश्यक हो)",
+    "p4": "तकनीकी सहायता की शुरुआत"
+  }
+},
+
+
+    "totalTime": {
+      "label": "Total Time",
+      "value": "7–15 दिन (project complexity के अनुसार)"
+    },
+
+    "includedTitle": "क्या Included है?",
+
+    "included": {
+      "domain": {
+        "title": "Free Domain",
+        "desc": ".in या .com domain (1 year free). Professional domain जैसे yourname.in"
+      },
+      "hosting": {
+        "title": "Free Hosting",
+        "desc": "Fast और secure hosting (1 year free). 99.9% uptime guarantee."
+      },
+      "email": {
+        "title": "Business Email",
+        "desc": "Professional email IDs जैसे yourname@yourbusiness.in"
+      },
+      "seo": {
+        "title": "Basic SEO",
+        "desc": "Google पर दिखने के लिए basic optimization. Meta tags और sitemap included."
+      },
+      "whatsapp": {
+        "title": "WhatsApp Integration",
+        "desc": "Click-to-chat WhatsApp button. Har page par floating button."
+      },
+      "support": {
+        "title": "Training & Support",
+        "desc": "Website manage करना सिखाया जाएगा. Free support included."
+      }
+    },
+
+    "final": {
+      "title": "Ready to Start?",
+      "subtitle": "WhatsApp पर message करें और project discuss करें. Free consultation!",
+      "whatsapp": "WhatsApp पर बात करें"
+    }
+  }
+  ,
+  
+  "industries": {
+    "title": "हम किन Businesses की मदद करते हैं",
+    "subtitle": "हर तरह के local business के लिए customized digital solutions",
+    "note": "अगर आपका business यहाँ listed नहीं है, तब भी चिंता न करें। हम हर तरह के business के लिए काम करते हैं।",
+    "ctaPrimary": "अपने Business के बारे में बताएं",
+    "whatsappMessage": "नमस्ते! मेरा business [business type] है और मुझे website या app चाहिए।",
+
+    "featuresTitle": "Industry-Specific Features",
+
+    "features": {
+  "retail": {
+    "title": "🏪 खुदरा दुकानों के लिए",
+    "f1": "उत्पाद सूची (चित्रों सहित)",
+    "f2": "ऑनलाइन ऑर्डर प्रणाली",
+    "f3": "स्टॉक एवं भंडारण प्रबंधन",
+    "f4": "व्हाट्सएप ऑर्डर सूचना",
+    "f5": "भुगतान गेटवे एकीकरण"
+  },
+  "school": {
+    "title": "📚 विद्यालय एवं कोचिंग संस्थानों के लिए",
+    "f1": "ऑनलाइन प्रवेश प्रपत्र",
+    "f2": "शुल्क भुगतान प्रणाली",
+    "f3": "परिणाम अपलोड सुविधा",
+    "f4": "सूचना पट्ट",
+    "f5": "अभिभावक–शिक्षक संवाद प्रणाली"
+  },
+  "restaurant": {
+    "title": "🍽️ रेस्टोरेंट एवं भोजनालयों के लिए",
+    "f1": "डिजिटल मेनू कार्ड",
+    "f2": "ऑनलाइन भोजन ऑर्डर सुविधा",
+    "f3": "टेबल बुकिंग प्रणाली",
+    "f4": "ग्राहक समीक्षाएँ",
+    "f5": "डिलीवरी ट्रैकिंग सुविधा"
+  },
+  "clinic": {
+    "title": "🏥 क्लिनिक एवं अस्पतालों के लिए",
+    "f1": "ऑनलाइन अपॉइंटमेंट बुकिंग",
+    "f2": "मरीज पंजीकरण प्रणाली",
+    "f3": "चिकित्सक समय-सारिणी प्रबंधन",
+    "f4": "प्रिस्क्रिप्शन अभिलेख",
+    "f5": "व्हाट्सएप / एसएमएस रिमाइंडर"
+  },
+  "salon": {
+    "title": "💈 सैलून एवं जिम के लिए",
+    "f1": "सेवा बुकिंग प्रणाली",
+    "f2": "सदस्यता प्रबंधन",
+    "f3": "पैकेज प्रदर्शन",
+    "f4": "पहले और बाद की गैलरी",
+    "f5": "ग्राहक प्रतिक्रिया प्रणाली"
+  },
+  "professional": {
+    "title": "💼 पेशेवर सेवाओं के लिए",
+    "f1": "सेवा पोर्टफोलियो",
+    "f2": "केस स्टडी",
+    "f3": "ग्राहक प्रशंसापत्र",
+    "f4": "परामर्श बुकिंग सुविधा",
+    "f5": "दस्तावेज़ अपलोड सुविधा"
+  }
+}
+,
+
+    "successTitle": "Industry-wise Success Stories",
+    "solution": "Solution",
+
+    "success": {
+      "s1": {
+        "title": "📱 Kumar Electronics – Electronics Shop",
+        "quote": "पहले बिक्री केवल दुकान तक सीमित थी। अब website और WhatsApp से रोज़ 5–7 orders आते हैं। Sales 40% बढ़ गई।",
+        "solution": "Professional Website + WhatsApp Integration"
+      },
+      "s2": {
+        "title": "🎓 Sharma Coaching Academy – Coaching Center",
+        "quote": "Online admission से हमारा काम बहुत आसान हो गया। हर महीने 20–25 नए admissions हो रहे हैं।",
+        "solution": "Website + Mobile App + Admin Panel"
+      },
+      "s3": {
+        "title": "🍴 Taste of Bihar – Restaurant",
+        "quote": "WhatsApp automation से orders manage करना आसान हो गया। Daily orders 50% बढ़े।",
+        "solution": "Website + Online Ordering + WhatsApp Automation"
+      },
+      "s4": {
+        "title": "🦷 Singh Dental Clinic – Dental Clinic",
+        "quote": "Online appointment booking से reception का load कम हुआ। Missed appointments 70% घटे।",
+        "solution": "Professional Website + Appointment Booking System"
+      }
+    },
+
+    "final": {
+      "title": "आपका Business अगली Success Story बन सकता है!",
+      "subtitle": "WhatsApp पर अपने business के बारे में बताएं, हम आपके लिए best solution बनाएंगे।",
+      "whatsapp": "WhatsApp पर बात करें"
+    }
+  }
+
+,
+  
+  "pricing": {
+    "whatsappMessage": "नमस्ते! मुझे pricing के बारे में और जानना है।",
+
+    "hero": {
+      "title": "Transparent Pricing",
+      "subtitle": "कोई hidden charges नहीं। जो देखें, वही pay करें।"
+    },
+
+    "note": {
+      "title": "Note",
+      "text1": "सभी prices one-time हैं (monthly services को छोड़कर)।",
+      "text2": "अगर आपको custom package चाहिए या कोई specific requirement है, तो हमें बताएं।"
+    },
+
+    "cta": {
+      "customQuote": "Custom Quote पाएं"
+    },
+
+    "payment": {
+      "title": "Payment Options",
+      "upi": {
+        "title": "UPI Payment",
+        "desc": "Google Pay, PhonePe, Paytm जैसे सभी UPI apps accept करते हैं।"
+      },
+      "bank": {
+        "title": "Bank Transfer",
+        "desc": "Direct bank transfer या NEFT/RTGS के through payment करें।"
+      },
+      "emi": {
+        "title": "EMI Option",
+        "desc": "बड़े projects के लिए EMI payment option available है। Details पूछें।"
+      },
+      "schedule": "Payment Schedule: 50% advance + 50% completion पर"
+    },
+
+    "maintenance": {
+      "title": "Maintenance & Renewal Costs",
+      "question": "दूसरे साल से क्या खर्चा होगा?",
+      "domain": {
+        "title": "Domain Renewal",
+        "price": "₹500 - ₹1,000 per year (.in या .com)"
+      },
+      "hosting": {
+        "title": "Hosting Renewal",
+        "price": "₹3,000 - ₹5,000 per year (traffic पर depend करता है)"
+      },
+      "support": {
+        "title": "Technical Support (Optional)",
+        "price": "₹2,000 - ₹3,000 per year (updates और maintenance के लिए)"
+      },
+      "total": {
+        "title": "Total Yearly Cost (Year 2 onwards)",
+        "price": "₹5,500 - ₹9,000 per year",
+        "note": "यानि monthly सिर्फ ₹450 - ₹750 (एक cup coffee से भी कम!)"
+      }
+    },
+
+    "final": {
+      "title": "आपके लिए कौन सा Plan सही है?",
+      "subtitle": "WhatsApp पर अपनी requirements बताएं, हम सही plan suggest करेंगे।",
+      "whatsapp": "WhatsApp पर Discuss करें"
+    }
+  }
+,
+  "services": {
+    "whatsappMessage": "नमस्ते! मुझे आपकी सेवाओं के बारे में पूरी जानकारी चाहिए।",
+
+    "hero": {
+      "title": "हमारी सेवाएँ",
+      "subtitle": "आपके स्थानीय व्यवसाय के लिए सम्पूर्ण डिजिटल समाधान"
+    },
+
+    "note": "सभी सेवाओं में आधारभूत सहयोग और एक वर्ष के लिए निःशुल्क डोमेन व होस्टिंग शामिल है।",
+
+    "cta": {
+      "custom": "कस्टम पैकेज के लिए संपर्क करें"
+    },
+
+    "why": {
+      "title": "एनएम इनोवेशन को ही क्यों चुनें?",
+
+      "cards": {
+        "pricing": {
+          "title": "किफायती मूल्य",
+          "desc": "स्थानीय व्यवसायों के लिए बजट के अनुसार पैकेज। कोई छिपा हुआ शुल्क नहीं। किस्तों में भुगतान की सुविधा उपलब्ध।"
+        },
+        "delivery": {
+          "title": "तेज़ डिलीवरी",
+          "desc": "7 से 15 दिनों में प्रोजेक्ट पूरा। समय पर कार्य पूर्ण करना हमारी प्राथमिकता है।"
+        },
+        "support": {
+          "title": "समर्पित सहयोग",
+          "desc": "लॉन्च के बाद भी पूरा सहयोग। व्हाट्सएप पर तुरंत सहायता और आवश्यक बदलाव।"
+        },
+        "mobile": {
+          "title": "मोबाइल के अनुकूल डिज़ाइन",
+          "desc": "सभी वेबसाइट और एप्लिकेशन मोबाइल पर पूरी तरह सही तरीके से कार्य करते हैं।"
+        },
+        "security": {
+          "title": "सुरक्षित और विश्वसनीय",
+          "desc": "आपका डाटा पूरी तरह सुरक्षित। नियमित बैकअप और 99.9% अपटाइम की गारंटी।"
+        },
+        "results": {
+          "title": "परिणामों पर केंद्रित",
+          "desc": "सिर्फ वेबसाइट नहीं, बल्कि वास्तविक परिणाम—अधिक ग्राहक, अधिक ऑर्डर और व्यवसाय की वृद्धि।"
+        }
+      }
+    }
+  }
+  ,
+  "faq": {
+    "title": "अक्सर पूछे जाने वाले प्रश्न",
+    "subtitle": "आपके सामान्य सवालों के उत्तर"
+  },
+
+  "automation": {
+    "title": "व्हाट्सएप ऑटोमेशन कैसे काम करता है?",
+    "subtitle": "वास्तविक व्यवसाय उदाहरण",
+    "customer": "ग्राहक",
+    "autoReply": "स्वचालित उत्तर",
+    "footerText": "चौबीसों घंटे स्वचालित उत्तर, लीड संग्रह और ग्राहक फॉलो-अप — सब कुछ अपने आप!",
+    "learnMore": "व्हाट्सएप ऑटोमेशन के बारे में और जानें"
+  },
+
+  "cta": {
+    "title": "आज ही अपने व्यवसाय को डिजिटल बनाएं",
+    "subtitle": "7 से 15 दिनों में वेबसाइट या ऐप तैयार। किफायती मूल्य। निःशुल्क सहयोग शामिल।",
+    "whatsapp": "व्हाट्सएप पर बात करें",
+    "call": "कॉल करें",
+    "whatsappMessage": "नमस्ते! मुझे अपने व्यवसाय के लिए डिजिटल समाधान चाहिए।"
+  },
+  
+  "hero": {
+    "title": "अपने स्थानीय व्यवसाय को डिजिटल बनाएं",
+    "subtitle": "प्रोफेशनल वेबसाइट, मोबाइल ऐप, डिजिटल मार्केटिंग और व्हाट्सएप ऑटोमेशन — सब कुछ एक ही जगह। बिहार के स्थानीय व्यवसायों के लिए किफायती डिजिटल समाधान।",
+    "whatsapp": "व्हाट्सएप पर बात करें",
+    "call": "अभी कॉल करें",
+    "whatsappMessage": "नमस्ते! मुझे अपने व्यवसाय के लिए वेबसाइट या ऐप चाहिए।"
+  }
+
+,
+  "footer": {
+    "about": "हम लोकल व्यवसायों को डिजिटल बनाते हैं। प्रोफेशनल वेबसाइट, मोबाइल ऐप और डिजिटल मार्केटिंग समाधान प्रदान करते हैं।",
+    "quickLinks": "क्विक लिंक",
+    "links": {
+      "services": "सेवाएँ",
+      "pricing": "प्राइसिंग",
+      "howItWorks": "कैसे काम करता है",
+      "industries": "इंडस्ट्रीज़",
+      "contact": "संपर्क करें"
+    },
+    "services": {
+      "title": "हमारी सेवाएँ",
+      "website": "वेबसाइट डेवलपमेंट",
+      "app": "मोबाइल ऐप डेवलपमेंट",
+      "marketing": "डिजिटल मार्केटिंग",
+      "whatsapp": "व्हाट्सएप ऑटोमेशन",
+      "automation": "बिज़नेस ऑटोमेशन"
+    },
+    "contact": {
+      "title": "संपर्क करें",
+      "whatsapp": "व्हाट्सएप पर बात करें"
+    },
+    "rights": "सभी अधिकार सुरक्षित।",
+    "madeWith": "भारत के लोकल व्यवसायों के लिए ❤️ से बनाया गया"
+  }
+,
+
+  "nav": {
+    "home": "होम",
+    "services": "सेवाएँ",
+    "how": "कैसे काम करता है",
+    "pricing": "प्राइसिंग",
+    "industries": "उद्योग",
+    "contact": "संपर्क"
+  }
+}
