@@ -1,7 +1,7 @@
 # 🚀 NMinovation — Innovation Platform
 
 🌐 Live: www.nminovation.com
-💻 Code: https://github.com/Vatsadi1/NMinovation
+💻 Code: https://github.com/vatsadi1/nm-inovation.git
 
 ---
 
